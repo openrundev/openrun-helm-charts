@@ -1,8 +1,8 @@
 apiVersion: v2
 name: openrun
 type: application
-version: 1.2612.70
-appVersion: 1.2612.70
+version: 1.2612.71
+appVersion: 1.2612.71
 
 description: OpenRun - App Deployment Simplified
 home: https://openrun.dev/
