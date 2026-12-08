@@ -2,6 +2,31 @@ apiVersion: v1
 entries:
   openrun:
   - apiVersion: v2
+    appVersion: 1.2612.80
+    created: "2026-12-08T23:34:11.411570976Z"
+    description: OpenRun - App Deployment Simplified
+    digest: e74e27498a7601ac465c747e28222624707c3b8e038e566e0135e03ca7470130
+    home: https://openrun.dev/
+    icon: https://openrun.dev/openrun.svg
+    keywords:
+    - openrun
+    - declarative
+    - deployment
+    - apps
+    - internal-tools
+    - open-source
+    maintainers:
+    - email: contact@openrun.dev
+      name: openrun
+      url: https://openrun.dev/
+    name: openrun
+    sources:
+    - https://github.com/openrundev/openrun-helm-charts.git
+    type: application
+    urls:
+    - https://github.com/openrundev/openrun-helm-charts/releases/download/openrun-1.2612.80/openrun-1.2612.80.tgz
+    version: 1.2612.80
+  - apiVersion: v2
     appVersion: 1.2612.71
     created: "2026-12-07T21:21:58.235827147Z"
     description: OpenRun - App Deployment Simplified
@@ -2076,4 +2101,4 @@ entries:
     urls:
     - https://github.com/openrundev/openrun-helm-charts/releases/download/openrun-0.1.2/openrun-0.1.2.tgz
     version: 0.1.2
-generated: "2026-12-07T21:21:58.236092751Z"
+generated: "2026-12-08T23:34:11.411711995Z"
